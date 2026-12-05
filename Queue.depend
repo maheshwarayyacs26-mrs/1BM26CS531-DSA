@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1584205420 source:c:\users\admin\desktop\harsha_c\queue\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1792130178 source:c:\users\admin\desktop\harsha_c\queue\src\circular_queue.cpp
+	<stdio.h>
+	<stdlib.h>
+
